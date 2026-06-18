@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Ranai</title>
+  <meta name="description" content="Get in touch with Ranai for orders, bespoke sizing, stockist and press enquiries." />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="header is-scrolled">
+    <a class="brand" href="index.html" aria-label="Ranai — home">
+      <img src="assets/logo.png" alt="Ranai" data-logo />
+      <span class="wordmark" hidden>R<b>a</b>nai</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Collection</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow" data-reveal="fade">We'd love to hear from you</span>
+        <h1 class="display" data-reveal>Get in Touch</h1>
+        <p class="lede" data-reveal data-delay="1">For orders, bespoke sizing, stockist or press enquiries — leave us a note and we will reply personally.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Form -->
+          <div data-reveal="left">
+            <form class="form" data-demo="Thank you — your message is on its way. We'll be in touch shortly.">
+              <div class="row-2">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input id="name" name="name" type="text" placeholder="Your name" required autocomplete="name" />
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" placeholder="you@email.com" required autocomplete="email" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="topic">Enquiry</label>
+                <select id="topic" name="topic">
+                  <option>Place / enquire about an order</option>
+                  <option>Bespoke sizing</option>
+                  <option>Stockist &amp; wholesale</option>
+                  <option>Press &amp; collaboration</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Tell us a little about what you're looking for…" required></textarea>
+              </div>
+              <button class="btn" type="submit"><span>Send Message</span></button>
+            </form>
+          </div>
+
+          <!-- Info -->
+          <div data-reveal="right">
+            <div class="info-row">
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+              <div><h4>Instagram</h4><p><a href="https://www.instagram.com/ranaiclothing" target="_blank" rel="noopener">@ranaiclothing</a></p></div>
+            </div>
+            <div class="info-row">
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+              <div><h4>Email</h4><p><a href="mailto:hello@ranai.com">hello@ranai.com</a></p></div>
+            </div>
+            <div class="info-row">
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16.5v3a2 2 0 0 1-2.2 2A19 19 0 0 1 3 4.2 2 2 0 0 1 5 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.6a2 2 0 0 1-.5 2.1L9 9.5a15 15 0 0 0 5.5 5.5l1.1-1.1a2 2 0 0 1 2.1-.5c.8.3 1.7.6 2.6.7a2 2 0 0 1 1.7 2z"/></svg></span>
+              <div><h4>WhatsApp / Orders</h4><p><a href="https://wa.me/">+92 ·</a></p></div>
+            </div>
+            <div class="info-row">
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+              <div><h4>Atelier</h4><p>By appointment</p></div>
+            </div>
+            <p class="muted" style="margin-top:28px;font-size:.92rem">We typically reply within one business day. For the fastest response on orders, message us on Instagram.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section section--light">
+      <div class="container">
+        <div class="newsletter">
+          <span class="eyebrow" data-reveal="fade">The Ranai List</span>
+          <h2 class="display" data-reveal style="margin-top:1rem">Stay in the loop.</h2>
+          <p class="muted" data-reveal data-delay="1">Private previews, restocks and a little inspiration.</p>
+          <form data-demo="Thank you — welcome to Ranai." data-reveal data-delay="2">
+            <input type="email" name="email" placeholder="Email address" required autocomplete="email" />
+            <button class="btn" type="submit"><span>Subscribe</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="assets/logo.png" alt="Ranai" data-logo />
+          <span class="wordmark" hidden>R<b>a</b>nai</span>
+          <p>Considered luxury clothing, handcrafted in limited editions. Grace, woven into every thread.</p>
+        </div>
+        <div class="footer__col"><h5>Shop</h5><a href="shop.html">Luxury Pret</a><a href="shop.html">Festive</a><a href="shop.html">Co-ords</a><a href="shop.html">Unstitched</a></div>
+        <div class="footer__col"><h5>House</h5><a href="about.html">Our Story</a><a href="about.html">Craftsmanship</a><a href="contact.html">Contact</a><a href="contact.html">Stockists</a></div>
+        <div class="footer__col"><h5>Care</h5><a href="contact.html">Shipping</a><a href="contact.html">Returns</a><a href="contact.html">Size Guide</a><a href="contact.html">FAQ</a></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Ranai. All rights reserved.</span>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/ranaiclothing" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="mailto:hello@ranai.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
